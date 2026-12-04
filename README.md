@@ -6,20 +6,21 @@ This project implements an ETL pipeline using Scala and Apache Spark to process 
 Raw Data ↓ Bronze Layer (Extraction) ↓ Silver Layer (Transformation & Cleaning) ↓ Gold Layer (Enrichment & Aggregation) ↓ Visualization
 
 ## Technologies Used
-Scala
-Apache Spark
-SBT
-XChart
-CSV Dataset
+1. Scala
+2. Apache Spark
+3. SBT
+4. XChart
+5. CSV Dataset
+
 ## Project Structure
 src/main/scala/
 
-Main.scala
-ExtractBronze.scala
-TransformationSilver.scala
-EnrichGold.scala
-VisualizeGold.scala
-Utils.scala
+1.Main.scala
+2.ExtractBronze.scala
+3.TransformationSilver.scala
+4.EnrichGold.scala
+5.VisualizeGold.scala
+6.Utils.scala
 
 ## ETL Workflow
 ### Bronze Layer
