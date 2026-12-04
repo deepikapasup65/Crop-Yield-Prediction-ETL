@@ -1,5 +1,5 @@
-Crop Yield Prediction ETL Pipeline
-Overview
+# Crop Yield Prediction ETL Pipeline
+## Overview
 This project implements an ETL pipeline using Scala and Apache Spark to process crop yield data. The data is transformed through Bronze, Silver, and Gold layers to generate meaningful agricultural insights and visualizations.
 
 Architecture
